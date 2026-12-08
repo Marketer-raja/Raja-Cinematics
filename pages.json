@@ -1,0 +1,107 @@
+{
+  "about": {
+    "title": "About Raja Cinematics",
+    "body": [
+      "Raja Cinematics is an international news publication covering world affairs, science, technology, business and culture. Our visual stories pair images with reporting so readers can explore a place or subject in context.",
+      "Source links accompany our explainers. Where a story revisits an earlier event or study, the text identifies the date of the original development."
+    ]
+  },
+  "contact": {
+    "title": "Contact us",
+    "body": [
+      "For questions about a story, include its headline, its web address and the passage you are asking about. For a photo or video question, identify the image or timestamp as well.",
+      "The publisher has yet to list a public contact address. This page will carry verified contact details when available."
+    ]
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "body": [
+      "Publisher review required before launch. This template explains the information a news publisher should describe in its final privacy notice.",
+      "The final notice should identify the publisher, its contact details, the information collected when people read articles or submit forms, and the purposes for that collection. It should name relevant service providers and describe retention, account controls and reader privacy requests.",
+      "Newsletter, analytics and advertising disclosures should reflect the services the publisher actually enables."
+    ]
+  },
+  "terms": {
+    "title": "Terms and conditions",
+    "body": [
+      "Publisher review required before launch. This template is a starting point for the publication’s terms of use.",
+      "The final terms should identify the publisher, describe permitted uses of site content, and explain how reader accounts, submissions and third-party materials are handled. The publisher should supply contact information and review any jurisdiction-specific provisions before publication."
+    ]
+  },
+  "cookies": {
+    "title": "Cookie policy",
+    "body": [
+      "Publisher review required before launch. This template requires a review of the cookies and other browser storage used by the deployed website.",
+      "The final policy should distinguish storage needed for authentication or reader preferences from optional analytics and advertising. It should name each provider, describe the information stored and explain how a reader can change consent choices."
+    ]
+  },
+  "editorial-policy": {
+    "title": "Editorial policy",
+    "body": [
+      "Raja Cinematics aims to give readers enough context to understand both a story and the evidence behind it. A report should distinguish what the sources establish, what an author interprets and what remains uncertain.",
+      "Editors should identify the origin of photographs and clearly describe illustrations or reconstructions. Sponsored material and opinion pieces should carry visible labels. A story about a past development should make its original date clear."
+    ]
+  },
+  "corrections-policy": {
+    "title": "Corrections policy",
+    "body": [
+      "A reader raising a possible error should identify the article, quote the disputed passage and give the reason for the concern. A primary document or an on-the-record source can help an editor check the issue.",
+      "When a substantive error is confirmed, the editor should update the article and add a dated note explaining the change. Corrections to a quotation, image identification or numerical claim should be specific enough for a returning reader to understand what changed."
+    ]
+  },
+  "fact-checking-policy": {
+    "title": "Fact-checking policy",
+    "body": [
+      "Editors should trace figures, dates and quotations to their original context before publication. Check the reporting period of a statistic, the distinction between a forecast and a measurement, and whether an image depicts the event in question.",
+      "Conflicting accounts require attribution and an account of what remains unclear. Automated drafts should receive human editorial review before they appear as published reporting."
+    ]
+  },
+  "copyright-policy": {
+    "title": "Copyright policy",
+    "body": [
+      "Publisher review required before launch. This template should be completed with the publisher’s rights contact and notice procedure.",
+      "An image credit identifies the creator or supplier. Permission to reproduce a photograph, article or video depends on the rights attached to that item. A rights enquiry should identify the material, its location on the site and the intended use.",
+      "For a rights complaint, the publisher should provide a verified channel and describe the information required for review."
+    ]
+  },
+  "disclaimer": {
+    "title": "Disclaimer",
+    "body": [
+      "Publisher review required before launch. This template should be adapted to the publication’s coverage and reviewed alongside its terms.",
+      "Articles may summarize earlier research, official statements or historical events. Readers can use the linked sources to check dates, scope and later revisions. Opinion and analysis should be identified wherever they appear."
+    ]
+  },
+  "advertise": {
+    "title": "Advertise with us",
+    "body": [
+      "Commercial placements should be clearly labeled so readers can distinguish an advertisement from an editorial story. Prospective partners should prepare the campaign objective, audience, proposed dates and creative format.",
+      "The publisher has yet to release a media kit, rate card or verified advertising contact."
+    ]
+  },
+  "careers": {
+    "title": "Careers",
+    "body": [
+      "There are no listed vacancies at present. A published opening should include the role, location or remote-work arrangements, responsibilities, application deadline and a verified way to apply."
+    ]
+  },
+  "team": {
+    "title": "Meet our team",
+    "body": [
+      "Published articles identify their authors or the editorial desk responsible for the text. Individual staff biographies will appear here after the publisher confirms names, roles and bylines."
+    ]
+  },
+  "news-tip": {
+    "title": "Submit a news tip",
+    "body": [
+      "A useful tip starts with what happened, where and when. Explain which details you observed directly and which came from someone else. A public document or link can help the newsroom check the lead.",
+      "A submission channel has yet to be listed. Please wait for a verified newsroom contact before sending personal information or unpublished material."
+    ]
+  },
+  "accessibility": {
+    "title": "Accessibility statement",
+    "body": [
+      "Raja Cinematics aims to make its reporting readable across screen sizes and accessible by keyboard. Text labels, descriptive headings and image descriptions help readers navigate the publication.",
+      "If you encounter a barrier, note the page address, the action you were trying to complete and the browser or assistive technology you used. This page will include a feedback channel once the publisher supplies a verified contact."
+    ]
+  }
+}

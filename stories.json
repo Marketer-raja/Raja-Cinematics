@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "earth-after-dark",
+    "title": "Earth after dark: what our lights reveal",
+    "deck": "NASA’s night maps trace the bright threads of human settlement across a planet in shadow.",
+    "category": "World",
+    "country": "Global",
+    "region": "Global",
+    "body": [
+      "Turn a globe to its night side and a new geography appears. Ribbons of light join bright clusters while large parts of the map fall away. NASA’s Earth at Night collection gives readers a way to follow those patterns across borders, then zoom out to see how one region fits into a continent.",
+      "Making a map of human lighting takes more than waiting for sunset. The night sky produces light of its own. Researchers working on NASA’s Black Marble maps remove natural and stray light to make signals from the ground easier to see.",
+      "One practical use comes after a disaster. Comparing observations of the same place can help researchers spot where familiar lights have dimmed. The images are also a reminder of the limits of the view from orbit. A dark patch tells us how much light the sensor detected. It takes information from the ground to explain who lives there and what happened."
+    ],
+    "source": "NASA Earth Observatory",
+    "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/",
+    "date": "2026-11-24",
+    "image": "/media/earth.jpg"
+  },
+  {
+    "slug": "solar-energy-growth",
+    "title": "Solar takes the lead in global energy growth",
+    "deck": "An IEA review finds that photovoltaics supplied more than a quarter of the increase in global energy supply in 2025.",
+    "category": "Climate",
+    "country": "Global",
+    "region": "Global",
+    "body": [
+      "The International Energy Agency’s April 2026 review of the previous year finds that solar power made the largest contribution to the worldwide increase in energy supply. Natural gas came second. The figures measure what was added during 2025 across the energy system.",
+      "The change was especially visible on electricity grids. Solar panels produced roughly 600 terawatt-hours more electricity worldwide in 2025 than a year earlier. Electricity demand also grew faster than energy demand overall, as buildings, industry, electric vehicles and data centres drew more power.",
+      "There are two different questions behind those figures. One asks which sources already supply the most energy. The other asks where the next increment came from. Solar’s milestone answers the second."
+    ],
+    "source": "International Energy Agency",
+    "url": "https://www.iea.org/news/global-energy-demand-growth-was-met-by-diverse-range-of-sources-in-2025-led-by-solar-and-then-gas",
+    "date": "2026-11-24",
+    "image": "/media/solar.jpg"
+  },
+  {
+    "slug": "tokyo-street-rhythm",
+    "title": "Tokyo, in the space between traffic lights",
+    "deck": "At Shibuya Crossing, the simplest way to read the city is to watch one cycle of the lights.",
+    "category": "Culture",
+    "country": "Japan",
+    "region": "Asia",
+    "body": [
+      "At the Shibuya Station end of the intersection, one set of pedestrian signals brings several streams of people into the road at once. Watch from the pavement and each group seems to have a different destination. Watch from above and those individual journeys form an intricate pattern.",
+      "Tokyo’s official visitor guide says more than a thousand people can pass through the crossing in a single cycle. One route takes pedestrians from the station toward Center Gai, a district of shops, bars and restaurants. A traveller following it moves almost directly from the railway system into the commercial life of the neighbourhood.",
+      "The familiar overhead image captures only half of the scene. At street level the view is brief, partly obscured and continuously changing. Waiting through one extra light offers a different way to see a place so often encountered first in photographs."
+    ],
+    "source": "Tokyo Convention & Visitors Bureau",
+    "url": "https://www.gotokyo.org/en/spot/78/",
+    "date": "2026-11-24",
+    "image": "/media/tokyo.jpg"
+  },
+  {
+    "slug": "printing-a-microchip",
+    "title": "How light prints the circuits inside a chip",
+    "deck": "Inside a fabrication plant, thin films and carefully patterned light turn silicon into working circuits.",
+    "category": "Technology",
+    "country": "Netherlands",
+    "region": "Europe",
+    "body": [
+      "A microchip starts as a set of patterns that must be made physical. In a fabrication plant, machines deposit thin layers of material on a silicon wafer. Different layers have different jobs, from carrying current to keeping adjacent components electrically separate.",
+      "Lithography supplies the pattern. A light-sensitive coating is applied to the wafer and exposed to patterned light. Subsequent steps develop that pattern and transfer it into the material underneath. Repeating the process builds up a three-dimensional network from a succession of flat layers.",
+      "Alignment is essential. A layer may be patterned as designed yet still fail to connect if it lands in the wrong place relative to the one beneath it. That is one reason fabrication depends on careful measurement between steps."
+    ],
+    "source": "ASML",
+    "url": "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made",
+    "date": "2026-11-24",
+    "image": "/media/technology.jpg"
+  },
+  {
+    "slug": "saving-moving-images",
+    "title": "What disappears when a film archive goes dark?",
+    "deck": "The work of preserving a film begins long before its next screening.",
+    "category": "Entertainment",
+    "country": "Global",
+    "region": "Global",
+    "body": [
+      "A film records more than its plot. A street scene keeps the passing shapes of vehicles, clothes and buildings. A newsreel preserves the choices a camera operator made about where to stand and when to cut. For a future viewer, those details may be as valuable as the event in the foreground.",
+      "In 1980 UNESCO adopted a recommendation urging countries to safeguard moving images as part of their heritage. It treats preservation as a public responsibility and considers access alongside the physical survival of recordings.",
+      "Those aims meet whenever an archive prepares a screening. Keeping a work safe gives future viewers a chance to see it. Keeping track of its origin and context gives those viewers a chance to understand what is on the screen."
+    ],
+    "source": "UNESCO",
+    "url": "https://www.unesco.org/en/legal-affairs/recommendation-safeguarding-and-preservation-moving-images",
+    "date": "2026-11-24",
+    "image": "/media/culture.jpg"
+  },
+  {
+    "slug": "buildings-and-carbon",
+    "title": "The carbon cost hidden in a city skyline",
+    "deck": "A global buildings report follows emissions from daily operations to the materials used in construction.",
+    "category": "Business",
+    "country": "Global",
+    "region": "Global",
+    "body": [
+      "A finished building has at least two energy stories. One began before anyone moved in, when its materials were extracted, manufactured and transported. The other continues for as long as people heat, cool, light and use the building.",
+      "The UN Environment Programme’s 2025–26 buildings report tracks the sector through measures that include energy codes, renewable power and investment in efficiency. That combination matters because a change visible in the electricity bill addresses only part of the building’s footprint.",
+      "For readers following a development proposal, the distinction suggests a practical question. Does a quoted emissions figure cover operating the building, constructing it, or both? A boundary drawn differently can change what looks like a fair comparison."
+    ],
+    "source": "United Nations Environment Programme",
+    "url": "https://wedocs.unep.org/items/dd0a1d99-dba3-46da-93ab-ef2a26fc3c14",
+    "date": "2026-11-24",
+    "image": "/media/business.jpg"
+  },
+  {
+    "slug": "taj-mahal-river-garden",
+    "title": "The Taj Mahal beyond the postcard",
+    "deck": "To understand the monument in Agra, start at the river and look back through the garden.",
+    "category": "Travel",
+    "country": "India",
+    "region": "Asia",
+    "body": [
+      "The Taj Mahal stands on the right bank of the Yamuna in Agra. A familiar photograph centers the white marble dome above a long reflecting pool. Widen the frame and the river becomes as important to the composition as the garden path that leads a visitor toward it.",
+      "UNESCO describes a Mughal garden covering almost 17 hectares. The emperor Shah Jahan commissioned the mausoleum in memory of his wife Mumtaz Mahal. The choice of site places that intensely personal monument within a much larger arrangement of trees, water, gateways and open ground.",
+      "Seen in sequence, the approach changes the scale of the building. First it is a distant silhouette, then a surface of marble and inlaid detail. The celebrated symmetry is something a visitor moves through."
+    ],
+    "source": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/252/",
+    "date": "2026-11-24",
+    "image": "/media/india.jpg"
+  },
+  {
+    "slug": "ocean-colour-from-space",
+    "title": "Reading the ocean, one wavelength at a time",
+    "deck": "NASA’s PACE mission measures subtle differences in the light returning from the sea.",
+    "category": "Science",
+    "country": "United States",
+    "region": "North America",
+    "body": [
+      "From orbit, stretches of ocean that appear equally blue to a human eye can return different signatures of light. NASA’s PACE mission, launched in February 2024, studies these variations alongside particles and clouds in the atmosphere.",
+      "Part of the signal comes from phytoplankton, the microscopic organisms that live in sunlit water. Their pigments interact with light. Measuring across many wavelengths helps researchers investigate differences that a conventional colour image would group together.",
+      "A satellite can revisit vast stretches of sea that would take a ship a long time to sample. The resulting observations give scientists a way to follow changes across ocean regions and to investigate how living communities respond to a changing environment."
+    ],
+    "source": "NASA",
+    "url": "https://science.nasa.gov/mission/pace/",
+    "date": "2026-11-24",
+    "image": "/media/space.jpg"
+  },
+  {
+    "slug": "keeping-night-sky-dark",
+    "title": "What a dark sky gives astronomers",
+    "deck": "The ability to detect faint objects depends on the brightness of the sky behind them.",
+    "category": "Science",
+    "country": "Global",
+    "region": "Global",
+    "body": [
+      "A distant object can be bright enough for a telescope to detect on one night and difficult to distinguish against a brighter background on another. For observers, the contrast between the object and the surrounding sky is part of the measurement.",
+      "Outdoor lighting can brighten that background when light scatters through the atmosphere. Astronomers call the resulting glow one of the most visible forms of light pollution. It changes the view even for people standing some distance from the lamps themselves.",
+      "Protecting an observing site therefore involves people beyond the boundary of the observatory. Decisions about where a lamp points, how powerful it is and when it runs can influence what a telescope sees."
+    ],
+    "source": "International Astronomical Union",
+    "url": "https://iauarchive.eso.org/public/themes/light_pollution/",
+    "date": "2026-11-24",
+    "image": "/media/glacier.jpg"
+  },
+  {
+    "slug": "forest-restoration",
+    "title": "What it takes for a forest to return",
+    "deck": "Restoring a woodland starts with understanding what stopped it from recovering on its own.",
+    "category": "Climate",
+    "country": "Global",
+    "region": "Global",
+    "body": [
+      "Counting new trees is straightforward. Judging whether a forest is recovering takes longer. A young canopy, a returning understory and space for wildlife each tell a different part of the story.",
+      "The UN Environment Programme’s guide to restoration describes a range of approaches, from active planting to removing pressures that keep an ecosystem from repairing itself. The appropriate choice depends on what was growing there before and what damaged it.",
+      "That starting point matters especially where land naturally supports grassland or savannah. A restoration plan can involve protecting grasses and removing invading woody growth. The useful question is what a healthy version of that particular place would look like."
+    ],
+    "source": "United Nations Environment Programme",
+    "url": "https://www.unep.org/en/news-and-stories/story/beginners-guide-ecosystem-restoration",
+    "date": "2026-11-24",
+    "image": "/media/forest.jpg"
+  }
+]
